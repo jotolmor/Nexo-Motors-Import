@@ -1,186 +1,417 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>nexomotorsimport | Coches de importación</title>
-    <meta name="description"
-        content="nexomotorsimport: coches de importación revisados, garantizados y listos para circular en España." />
+  <title>Nexo Motors Import | Coches de importación en España</title>
 
-    <link rel="stylesheet" href="/styles.css">
+  <meta name="description" content="Nexo Motors Import: importamos coches de Alemania y Europa con transporte, documentación, ITV, matriculación y entrega en España." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Nexo Motors Import" />
+  <meta name="theme-color" content="#061a2e" />
+
+  <meta property="og:title" content="Nexo Motors Import | Coches de importación" />
+  <meta property="og:description" content="Encuentra coches de importación revisados, garantizados y listos para circular en España." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nexomotorsimport.com/" />
+  <meta property="og:image" content="https://nexomotorsimport.com/assets/img/logo-nexo-motors-import.png" />
+
+  <link rel="canonical" href="https://nexomotorsimport.com/" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "Nexo Motors Import",
+    "url": "https://nexomotorsimport.com",
+    "logo": "https://nexomotorsimport.com/assets/img/logo-nexo-motors-import.png",
+    "description": "Especialistas en coches de importación desde Europa para España.",
+    "areaServed": "España",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+34 000 000 000",
+      "contactType": "sales",
+      "availableLanguage": ["Spanish"]
+    }
+  }
+  </script>
 </head>
 
 <body>
-    <header class="site-header">
-        <nav class="nav container" aria-label="Navegación principal">
-            <a href="index.html" class="nav__logo">nexomotors<span>import</span></a>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
-            <input type="checkbox" id="menu-toggle" class="nav__toggle" />
-            <label for="menu-toggle" class="nav__button" aria-hidden="true">
-                <span class="nav__line"></span>
-            </label>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="nav__brand" href="/" aria-label="Nexo Motors Import - Inicio">
+        <img
+          class="nav__logo"
+          src="/assets/img/logo-nexo-motors-import.png"
+          alt="Nexo Motors Import"
+          width="220"
+          height="80"
+        />
+      </a>
 
-            <ul class="nav__list">
-                <li><a class="nav__link" href="#coches">Coches</a></li>
-                <li><a class="nav__link" href="#proceso">Proceso</a></li>
-                <li><a class="nav__link" href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+      <input class="nav__toggle" type="checkbox" id="menu-toggle" aria-label="Abrir menú" />
+      <label class="nav__button" for="menu-toggle" aria-hidden="true">
+        <span class="nav__line"></span>
+      </label>
 
-    <main>
-        <section class="hero">
-            <div class="container hero__content">
-                <div class="hero__text">
-                    <p class="eyebrow">Coches de importación</p>
-                    <h1 class="hero__title">
-                        Importamos tu coche ideal desde Europa, listo para circular en España
-                    </h1>
-                    <p class="hero__description">
-                        Buscamos las mejores unidades, negociamos el precio, gestionamos transporte, ITV, documentación
-                        y matriculación. Compra segura, transparente y acompañada de principio a fin.
-                    </p>
-                    <div class="hero__actions">
-                        <a href="#coches" class="button button--primary">Ver coches disponibles</a>
-                        <a href="#contacto" class="button button--secondary">Solicitar asesoramiento</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section class="trust-strip">
-            <div class="container trust-strip__grid">
-                <article class="trust-strip__item">
-                    <strong>30-40 días</strong>
-                    <span>Entrega estimada</span>
-                </article>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#stock">Stock</a></li>
+        <li><a class="nav__link" href="#proceso">Cómo funciona</a></li>
+        <li><a class="nav__link" href="#garantias">Garantías</a></li>
+        <li><a class="nav__link" href="#faq">FAQ</a></li>
+        <li><a class="nav__link nav__link--cta" href="#contacto">Contactar</a></li>
+      </ul>
+    </nav>
+  </header>
 
-                <article class="trust-strip__item">
-                    <strong>Europa</strong>
-                    <span>Búsqueda personalizada</span>
-                </article>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Importación premium de vehículos</p>
 
-                <article class="trust-strip__item">
-                    <strong>Transporte</strong>
-                    <span>Camión asegurado</span>
-                </article>
+          <h1 class="hero__title" id="hero-title">
+            Tu próximo coche en Europa, listo para conducir en España
+          </h1>
 
-                <article class="trust-strip__item">
-                    <strong>Todo incluido</strong>
-                    <span>ITV, documentación y matrícula</span>
-                </article>
-            </div>
-        </section>
+          <p class="hero__text">
+            Buscamos, verificamos, negociamos, transportamos y matriculamos tu coche de importación con un proceso seguro, claro y acompañado de principio a fin.
+          </p>
 
-        <section class="search-section">
-            <div class="container">
-                <h2 class="section-title">Encuentra tu coche</h2>
+          <div class="hero__actions" aria-label="Acciones principales">
+            <a class="button button--primary" href="#stock">Ver coches disponibles</a>
+            <a class="button button--secondary" href="#contacto">Solicitar búsqueda personalizada</a>
+          </div>
 
-                <form class="search-form" id="searchForm">
-                    <label class="search-form__field">
-                        <span>Marca</span>
-                        <input type="text" id="marca" placeholder="BMW, Audi..." />
-                    </label>
-
-                    <label class="search-form__field">
-                        <span>Precio máximo</span>
-                        <input type="number" id="precio" placeholder="35000" />
-                    </label>
-
-                    <button class="button button--primary search-form__submit" type="submit">
-                        Buscar coche
-                    </button>
-                </form>
-            </div>
-        </section>
-
-        <section class="vehicles" id="coches">
-            <div class="container">
-                <h2 class="section-title">Vehículos disponibles</h2>
-                <div class="vehicles__grid" id="vehiclesContainer" aria-live="polite"></div>
-            </div>
-        </section>
-
-        <section class="process container" id="proceso">
-            <p class="eyebrow">Proceso simplificado</p>
-            <h2 class="section-title">Cómo funciona</h2>
-
-            <ol class="process__list">
-                <li class="process__item">Nos dices qué coche buscas.</li>
-                <li class="process__item">Te enviamos opciones adaptadas.</li>
-                <li class="process__item">Negociamos con concesionarios europeos.</li>
-                <li class="process__item">Gestionamos contratos y documentación.</li>
-                <li class="process__item">Transportamos el vehículo asegurado.</li>
-                <li class="process__item">Matriculación y entrega en España.</li>
-            </ol>
-        </section>
-
-        <section class="cta-band">
-            <div class="container cta-band__content">
-                <h2 class="cta-band__title">¿Quieres que encontremos tu coche ideal?</h2>
-                <a href="#contacto" class="button button--light">Contactar ahora</a>
-            </div>
-        </section>
-
-        <section class="contact" id="contacto">
-            <div class="container contact__grid">
-                <div class="contact__info">
-                    <p class="eyebrow">Respuesta rápida</p>
-                    <h2 class="section-title">Solicita información</h2>
-                    <p>Cuéntanos qué coche buscas y te enviaremos opciones adaptadas sin compromiso.</p>
-                    <a href="https://wa.me/34000000000" class="button button--whatsapp" target="_blank" rel="noopener">
-                        WhatsApp
-                    </a>
-                </div>
-
-                <form class="contact-form">
-                    <label class="contact-form__field">
-                        <span>Nombre</span>
-                        <input type="text" required />
-                    </label>
-
-                    <label class="contact-form__field">
-                        <span>Teléfono</span>
-                        <input type="tel" required />
-                    </label>
-
-                    <label class="contact-form__field">
-                        <span>Email</span>
-                        <input type="email" required />
-                    </label>
-
-                    <label class="contact-form__field">
-                        <span>Mensaje</span>
-                        <textarea rows="5"></textarea>
-                    </label>
-
-                    <button class="button button--primary" type="submit">Enviar solicitud</button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer__grid">
-            <div>
-                <a href="index.html" class="footer__logo">nexomotorsimport</a>
-                <p class="footer__text">Especialistas en coches de importación para España.</p>
-            </div>
-
-            <address class="footer__address">
-                <strong>Contacto</strong>
-                <a href="tel:+34000000000">+34 000 000 000</a>
-                <a href="mailto:info@nexomotorsimport.com">info@nexomotorsimport.com</a>
-                <span>España</span>
-            </address>
+          <ul class="hero__stats" aria-label="Ventajas principales">
+            <li><strong>30-40 días</strong><span>Entrega estimada</span></li>
+            <li><strong>Europa</strong><span>Búsqueda profesional</span></li>
+            <li><strong>Transporte</strong><span>Camión asegurado</span></li>
+          </ul>
         </div>
 
-        <p class="footer__copy">© <span id="year"></span> nexomotorsimport</p>
-    </footer>
+        <aside class="hero-card" aria-label="Servicio destacado">
+          <div class="hero-card__top">
+            <span class="hero-card__badge">Servicio integral</span>
+            <strong>Importación llave en mano</strong>
+          </div>
 
-    <script src="js/app.js" defer></script>
-    <script src="js/filtros.js" defer></script>
+          <ul class="hero-card__list">
+            <li>Historial y kilometraje revisados</li>
+            <li>Negociación con concesionarios europeos</li>
+            <li>Contratos y documentación controlados</li>
+            <li>ITV, matriculación y entrega en España</li>
+          </ul>
+
+          <a class="hero-card__link" href="#proceso">Ver proceso completo</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="search-panel" aria-labelledby="search-title">
+      <div class="container">
+        <div class="search-panel__box">
+          <div class="section-header section-header--compact">
+            <p class="eyebrow">Buscador tipo portal</p>
+            <h2 class="section-title" id="search-title">Encuentra tu coche ideal</h2>
+          </div>
+
+          <form class="search-form" id="searchForm" action="#" method="get">
+            <label class="search-form__field">
+              <span>Marca</span>
+              <input id="marca" name="marca" type="text" placeholder="BMW, Audi, Mercedes..." autocomplete="off" />
+            </label>
+
+            <label class="search-form__field">
+              <span>Modelo</span>
+              <input id="modelo" name="modelo" type="text" placeholder="Serie 3, A5, Clase C..." autocomplete="off" />
+            </label>
+
+            <label class="search-form__field">
+              <span>Precio máximo</span>
+              <input id="precio" name="precio" type="number" min="0" step="500" placeholder="40.000" />
+            </label>
+
+            <label class="search-form__field">
+              <span>Año mínimo</span>
+              <input id="anio" name="anio" type="number" min="1990" max="2035" placeholder="2020" />
+            </label>
+
+            <label class="search-form__field">
+              <span>Combustible</span>
+              <select id="combustible" name="combustible">
+                <option value="">Todos</option>
+                <option value="Gasoil">Gasoil</option>
+                <option value="Gasolina">Gasolina</option>
+                <option value="Electrico">Eléctrico</option>
+                <option value="Hibrido">Híbrido</option>
+                <option value="Hibrido Enchufable">Híbrido enchufable</option>
+              </select>
+            </label>
+
+            <button class="button button--primary search-form__submit" type="submit">
+              Buscar coche
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Motivos de confianza">
+      <div class="container trust-strip__grid">
+        <article class="trust-item">
+          <strong>Compra segura</strong>
+          <span>Revisión documental y trazabilidad</span>
+        </article>
+
+        <article class="trust-item">
+          <strong>Transporte asegurado</strong>
+          <span>Vehículo protegido hasta España</span>
+        </article>
+
+        <article class="trust-item">
+          <strong>Matriculación incluida</strong>
+          <span>ITV, impuestos y documentación</span>
+        </article>
+
+        <article class="trust-item">
+          <strong>Asesoramiento experto</strong>
+          <span>Opciones adaptadas a tu presupuesto</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="vehicles-section" id="stock" aria-labelledby="stock-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Stock seleccionado</p>
+            <h2 class="section-title" id="stock-title">Vehículos disponibles</h2>
+          </div>
+
+          <a class="section-header__link" href="#contacto">¿No ves lo que buscas?</a>
+        </div>
+
+        <div class="vehicles-layout">
+          <aside class="sidebar-filter" aria-label="Filtros rápidos">
+            <h3 class="sidebar-filter__title">Filtros rápidos</h3>
+
+            <ul class="sidebar-filter__list">
+              <li>IVA deducible</li>
+              <li>Automáticos</li>
+              <li>Bajo kilometraje</li>
+              <li>Recién matriculados</li>
+              <li>Entrega en 30-40 días</li>
+            </ul>
+
+            <a class="button button--dark" href="#contacto">Búsqueda a medida</a>
+          </aside>
+
+          <div class="vehicles__grid" id="vehiclesContainer" aria-live="polite">
+            <article class="empty-state">
+              <h3>Cargando vehículos...</h3>
+              <p>Estamos consultando el stock disponible.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="proceso" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Proceso transparente</p>
+            <h2 class="section-title" id="process-title">Así importamos tu coche</h2>
+          </div>
+        </div>
+
+        <ol class="process__grid">
+          <li class="process-card">
+            <strong>Dinos qué buscas</strong>
+            <span>Marca, modelo, presupuesto, uso y preferencias.</span>
+          </li>
+
+          <li class="process-card">
+            <strong>Seleccionamos opciones</strong>
+            <span>Analizamos mercado europeo y filtramos unidades interesantes.</span>
+          </li>
+
+          <li class="process-card">
+            <strong>Negociamos el precio</strong>
+            <span>Contactamos con concesionarios para conseguir mejores condiciones.</span>
+          </li>
+
+          <li class="process-card">
+            <strong>Compra segura</strong>
+            <span>Revisamos contratos, documentación, historial y kilometraje.</span>
+          </li>
+
+          <li class="process-card">
+            <strong>Transporte asegurado</strong>
+            <span>Movemos el vehículo en camión hasta nuestro centro logístico.</span>
+          </li>
+
+          <li class="process-card">
+            <strong>Entrega en España</strong>
+            <span>Gestionamos ITV, matriculación y entrega final.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="guarantees" id="garantias" aria-labelledby="guarantees-title">
+      <div class="container guarantees__grid">
+        <div>
+          <p class="eyebrow">Seguridad antes de comprar</p>
+          <h2 class="section-title" id="guarantees-title">Compra con información, no con incertidumbre</h2>
+          <p class="guarantees__text">
+            Nuestro trabajo es reducir riesgos: verificamos datos, documentación, estado comercial, origen y condiciones antes de avanzar.
+          </p>
+        </div>
+
+        <div class="guarantees__cards">
+          <article class="guarantee-card">
+            <h3>Historial verificado</h3>
+            <p>Comprobamos documentación, kilometraje y coherencia del anuncio.</p>
+          </article>
+
+          <article class="guarantee-card">
+            <h3>Costes claros</h3>
+            <p>Te explicamos precio, transporte, impuestos, ITV y matriculación.</p>
+          </article>
+
+          <article class="guarantee-card">
+            <h3>Acompañamiento real</h3>
+            <p>Te asesoramos antes, durante y después de la compra.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="conversion-band" aria-labelledby="conversion-title">
+      <div class="container conversion-band__grid">
+        <div>
+          <p class="eyebrow">Búsqueda personalizada</p>
+          <h2 id="conversion-title">¿Quieres que encontremos tu coche?</h2>
+          <p>Te enviamos varias opciones reales, comparadas y adaptadas a tu presupuesto.</p>
+        </div>
+
+        <a class="button button--primary" href="#contacto">Solicitar asesoramiento</a>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div>
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="section-title" id="faq-title">Dudas habituales</h2>
+        </div>
+
+        <div class="faq__items">
+          <details class="faq-item">
+            <summary>¿Cuánto tarda el proceso?</summary>
+            <p>Normalmente entre 30 y 40 días desde que se inicia la compra hasta la entrega matriculada en España.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Puedo pedir un coche concreto?</summary>
+            <p>Sí. Podemos buscar por marca, modelo, versión, combustible, kilometraje, país y presupuesto.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿El precio incluye la matriculación?</summary>
+            <p>Depende del vehículo y del presupuesto final. Te detallamos todos los costes antes de avanzar.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Trabajáis con coches con IVA deducible?</summary>
+            <p>Sí, podemos filtrar unidades con IVA deducible para profesionales y empresas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__content">
+          <p class="eyebrow">Respuesta rápida</p>
+          <h2 class="section-title" id="contact-title">Solicita información sin compromiso</h2>
+          <p>
+            Indícanos qué coche quieres importar y te ayudamos a encontrar opciones reales en Europa.
+          </p>
+
+          <div class="contact__actions">
+            <a class="button button--whatsapp" href="https://wa.me/34000000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20coche%20de%20importaci%C3%B3n" target="_blank" rel="noopener noreferrer">
+              Hablar por WhatsApp
+            </a>
+            <a class="button button--dark" href="tel:+34000000000">Llamar ahora</a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label class="contact-form__field">
+            <span>Nombre</span>
+            <input type="text" name="nombre" autocomplete="name" required />
+          </label>
+
+          <label class="contact-form__field">
+            <span>Teléfono</span>
+            <input type="tel" name="telefono" autocomplete="tel" required />
+          </label>
+
+          <label class="contact-form__field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+
+          <label class="contact-form__field">
+            <span>¿Qué coche buscas?</span>
+            <textarea name="mensaje" rows="5" placeholder="Marca, modelo, presupuesto, año, combustible..."></textarea>
+          </label>
+
+          <button class="button button--primary" type="submit">Enviar solicitud</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <img
+          class="footer__logo"
+          src="/img/logo-nexo-motors-import.png"
+          alt="Nexo Motors Import"
+          width="220"
+          height="80"
+        />
+        <p>Especialistas en coches de importación desde Europa para España.</p>
+      </div>
+
+      <address class="footer__address">
+        <strong>Contacto</strong>
+        <a href="tel:+34000000000">+34 000 000 000</a>
+        <a href="mailto:info@nexomotorsimport.com">info@nexomotorsimport.com</a>
+        <span>España</span>
+      </address>
+
+      <nav class="footer__nav" aria-label="Enlaces legales">
+        <a href="#">Aviso legal</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Cookies</a>
+      </nav>
+    </div>
+
+    <p class="footer__copy">© <span id="year"></span> Nexo Motors Import. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="/js/app.js" defer></script>
+  <script src="/js/filtros.js" defer></script>
 </body>
-
 </html>
