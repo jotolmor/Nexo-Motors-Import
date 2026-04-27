@@ -19,8 +19,6 @@ try {
     );
 } catch (PDOException $e) {
     http_response_code(500);
-    echo json_encode([
-        'error' => 'Error de conexión con la base de datos'
-    ]);
+    echo json_encode(['error' => 'Error interno']);
     exit;
 }

@@ -1,11 +1,14 @@
 <?php
+
+require_once __DIR__ . '/auth.php';
+require_once __DIR__ . '/../backend/config.php';
 session_start();
 
 if (empty($_SESSION['admin_logged'])) {
     header('Location: login.php');
     exit;
 }
-require_once '../backend/config.php';
+
 
 $stmt = $pdo->query("SELECT * FROM coches ORDER BY creado_en DESC");
 $coches = $stmt->fetchAll();
@@ -28,7 +31,7 @@ $coches = $stmt->fetchAll();
         <p>
             <a class="button button--primary" href="crear-coche.php">Añadir coche</a>
         </p>
-
+        <a class="button button--dark" href="logout.php">Cerrar sesión</a>
         <div class="admin-table">
             <table>
                 <thead>

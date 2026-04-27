@@ -1,11 +1,14 @@
 <?php
+
+require_once __DIR__ . '/auth.php';
+require_once __DIR__ . '/../backend/config.php';
+
 session_start();
 
 if (empty($_SESSION['admin_logged'])) {
     header('Location: login.php');
     exit;
 }
-require_once '../backend/config.php';
 
 $totalStmt = $pdo->query("SELECT COUNT(*) AS total FROM coches");
 $total = $totalStmt->fetch()['total'];
@@ -70,6 +73,7 @@ $vendidos = $vendidosStmt->fetch()['total'];
             <a class="button button--secondary-dark" href="coches.php">Gestionar coches</a>
             <a class="button button--secondary-dark" href="../index.html">Ver web pública</a>
         </nav>
+        <a class="button button--dark" href="logout.php">Cerrar sesión</a>
     </main>
 
 </body>

@@ -1,11 +1,12 @@
 <?php
-session_start();
 
-if (empty($_SESSION['admin_logged'])) {
-    header('Location: login.php');
-    exit;
+require_once __DIR__ . '/auth.php';
+
+if (empty($_SESSION['csrf_token'])) {
+    $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
 }
 ?>
+
 
 <!DOCTYPE html>
 <html lang="es">
@@ -26,6 +27,7 @@ if (empty($_SESSION['admin_logged'])) {
                 <span>Imagen del coche</span>
                 <input type="file" name="imagen" accept="image/jpeg,image/png,image/webp" required>
             </label>
+            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($_SESSION['csrf_token'], ENT_QUOTES, 'UTF-8') ?>">
             <input name="marca" placeholder="Marca" required>
             <input name="modelo" placeholder="Modelo" required>
             <input name="variante" placeholder="Variante">
