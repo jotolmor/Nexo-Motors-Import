@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>nexomotorsimport | Coches de importación</title>
+    <meta name="description"
+        content="nexomotorsimport: coches de importación revisados, garantizados y listos para circular en España." />
+
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegación principal">
+            <a href="index.html" class="nav__logo">nexomotors<span>import</span></a>
+
+            <input type="checkbox" id="menu-toggle" class="nav__toggle" />
+            <label for="menu-toggle" class="nav__button" aria-hidden="true">
+                <span class="nav__line"></span>
+            </label>
+
+            <ul class="nav__list">
+                <li><a class="nav__link" href="#coches">Coches</a></li>
+                <li><a class="nav__link" href="#proceso">Proceso</a></li>
+                <li><a class="nav__link" href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <p class="eyebrow">Coches de importación</p>
+                    <h1 class="hero__title">
+                        Importamos tu coche ideal desde Europa, listo para circular en España
+                    </h1>
+                    <p class="hero__description">
+                        Buscamos las mejores unidades, negociamos el precio, gestionamos transporte, ITV, documentación
+                        y matriculación. Compra segura, transparente y acompañada de principio a fin.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#coches" class="button button--primary">Ver coches disponibles</a>
+                        <a href="#contacto" class="button button--secondary">Solicitar asesoramiento</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="trust-strip">
+            <div class="container trust-strip__grid">
+                <article class="trust-strip__item">
+                    <strong>30-40 días</strong>
+                    <span>Entrega estimada</span>
+                </article>
+
+                <article class="trust-strip__item">
+                    <strong>Europa</strong>
+                    <span>Búsqueda personalizada</span>
+                </article>
+
+                <article class="trust-strip__item">
+                    <strong>Transporte</strong>
+                    <span>Camión asegurado</span>
+                </article>
+
+                <article class="trust-strip__item">
+                    <strong>Todo incluido</strong>
+                    <span>ITV, documentación y matrícula</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="container">
+                <h2 class="section-title">Encuentra tu coche</h2>
+
+                <form class="search-form" id="searchForm">
+                    <label class="search-form__field">
+                        <span>Marca</span>
+                        <input type="text" id="marca" placeholder="BMW, Audi..." />
+                    </label>
+
+                    <label class="search-form__field">
+                        <span>Precio máximo</span>
+                        <input type="number" id="precio" placeholder="35000" />
+                    </label>
+
+                    <button class="button button--primary search-form__submit" type="submit">
+                        Buscar coche
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section class="vehicles" id="coches">
+            <div class="container">
+                <h2 class="section-title">Vehículos disponibles</h2>
+                <div class="vehicles__grid" id="vehiclesContainer" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="process container" id="proceso">
+            <p class="eyebrow">Proceso simplificado</p>
+            <h2 class="section-title">Cómo funciona</h2>
+
+            <ol class="process__list">
+                <li class="process__item">Nos dices qué coche buscas.</li>
+                <li class="process__item">Te enviamos opciones adaptadas.</li>
+                <li class="process__item">Negociamos con concesionarios europeos.</li>
+                <li class="process__item">Gestionamos contratos y documentación.</li>
+                <li class="process__item">Transportamos el vehículo asegurado.</li>
+                <li class="process__item">Matriculación y entrega en España.</li>
+            </ol>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-band__content">
+                <h2 class="cta-band__title">¿Quieres que encontremos tu coche ideal?</h2>
+                <a href="#contacto" class="button button--light">Contactar ahora</a>
+            </div>
+        </section>
+
+        <section class="contact" id="contacto">
+            <div class="container contact__grid">
+                <div class="contact__info">
+                    <p class="eyebrow">Respuesta rápida</p>
+                    <h2 class="section-title">Solicita información</h2>
+                    <p>Cuéntanos qué coche buscas y te enviaremos opciones adaptadas sin compromiso.</p>
+                    <a href="https://wa.me/34000000000" class="button button--whatsapp" target="_blank" rel="noopener">
+                        WhatsApp
+                    </a>
+                </div>
+
+                <form class="contact-form">
+                    <label class="contact-form__field">
+                        <span>Nombre</span>
+                        <input type="text" required />
+                    </label>
+
+                    <label class="contact-form__field">
+                        <span>Teléfono</span>
+                        <input type="tel" required />
+                    </label>
+
+                    <label class="contact-form__field">
+                        <span>Email</span>
+                        <input type="email" required />
+                    </label>
+
+                    <label class="contact-form__field">
+                        <span>Mensaje</span>
+                        <textarea rows="5"></textarea>
+                    </label>
+
+                    <button class="button button--primary" type="submit">Enviar solicitud</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a href="index.html" class="footer__logo">nexomotorsimport</a>
+                <p class="footer__text">Especialistas en coches de importación para España.</p>
+            </div>
+
+            <address class="footer__address">
+                <strong>Contacto</strong>
+                <a href="tel:+34000000000">+34 000 000 000</a>
+                <a href="mailto:info@nexomotorsimport.com">info@nexomotorsimport.com</a>
+                <span>España</span>
+            </address>
+        </div>
+
+        <p class="footer__copy">© <span id="year"></span> nexomotorsimport</p>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+    <script src="js/filtros.js" defer></script>
+</body>
+
+</html>

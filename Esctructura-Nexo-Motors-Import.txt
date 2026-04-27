@@ -1,0 +1,33 @@
+Nexo Motors Import
+│   coche.html
+│   index.html
+│   README.md
+│   style.css
+│   
+├───admin
+│       coches.php
+│       crear-coche.php
+│       editar-coche.php
+│       index.php
+│       login.php
+│       logout.php
+│       
+├───backend
+│       coche-crear.php
+│       coche-detalle.php
+│       coche-editar.php
+│       coche-eliminar.php
+│       coches-listar.php
+│       config.php
+│       subir-imagen.php
+│       
+├───database
+│       database.sql
+│       
+├───js
+│       app.js
+│       coche-detalle.js
+│       filtros.js
+│       
+└───uploads
+    └───coches
